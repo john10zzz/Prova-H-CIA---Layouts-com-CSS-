@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo Flexbox</title>
+  <style>
+    /* ---------- Estilos do Corpo ---------- */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* altura total da tela */
+      margin: 0;
+    }
+
+    /* ---------- Contêiner Flex ---------- */
+    .container {
+      display: flex; /* ativa o Flexbox */
+      justify-content: center; /* centraliza horizontalmente */
+      align-items: center;     /* centraliza verticalmente */
+      min-height: 300px;       /* altura mínima para visualização do alinhamento */
+      background-color: #3498db;
+      padding: 20px;
+      border-radius: 10px;
+      gap: 20px; /* espaço entre as caixas */
+    }
+
+    /* ---------- Caixas Internas ---------- */
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #e74c3c;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+  </div>
+
+</body>
+</html>
